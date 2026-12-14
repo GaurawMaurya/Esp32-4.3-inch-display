@@ -1,0 +1,17 @@
+{
+    "idf.currentSetup": "C:\\esp\\v5.3.5\\esp-idf",
+    "idf.customExtraVars": {
+        "IDF_TARGET": "esp32s3"
+    },
+    "clangd.path": "C:\\Espressif\\tools\\esp-clang\\16.0.1-fe4f10a809\\esp-clang\\bin\\clangd.exe",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**",
+      "--compile-commands-dir=c:\\Users\\Rahul CCS\\Downloads\\ESP32-S3-Touch-LCD-4.3-Demo\\ESP32-S3-Touch-LCD-4.3-Demo\\ESP-IDF\\08_lvgl_Porting\\build"
+    ],
+    "idf.port": "COM3",
+    "idf.flashType": "UART",
+    "idf.openOcdConfigs": [
+        "board/esp32s3-builtin.cfg"
+    ]
+}
